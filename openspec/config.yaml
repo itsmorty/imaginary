@@ -1,0 +1,26 @@
+schema: spec-driven
+
+context: |
+  Project: Imaginary — Interactive Visual Science Storytelling Website
+  Icon: "i"
+  Tech stack: Next.js (App Router, RSC), TypeScript, React
+  UI: shadcn/ui + Base UI
+  Visuals: Rive (2D animations), Three.js via @react-three/fiber + drei (3D)
+  Content: MDX files (no CMS), co-located with interactive modules
+  Scroll: Scroll-driven animation orchestration (framer-motion or Lenis)
+  Email: Resend for newsletter notifications
+  Monetization: Donation button (Ko-fi / Buy Me a Coffee style)
+  Style: Long-form scroll-driven stories with embedded interactive 2D/3D modules
+  Inspiration: visualrambling.space
+  Language: English (multilingual planned for future)
+  Mobile: Must be performant on mobile (basic shapes, no heavy textures)
+  Solo developer using AI agents for content creation
+  Domain: Science education — math, chemistry, physics explained visually
+
+rules:
+  proposal:
+    - Keep proposals focused and concise
+    - Always include Non-goals section
+  tasks:
+    - Break tasks into chunks of max 2 hours
+    - Group tasks by concern (scaffold, UI, content pipeline, integrations)
